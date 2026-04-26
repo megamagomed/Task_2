@@ -1,0 +1,12 @@
+BASE_URL = "https://stellarburgers.education-services.ru"
+INGREDIENTS_URL = f"{BASE_URL}/api/ingredients"
+ORDER_URL = f"{BASE_URL}/api/orders"
+RESET_PASSWORD_URL = f"{BASE_URL}/api/password-reset"
+RESET_URL = f"{BASE_URL}/api/password-reset/reset"
+CREATE_USER_URL = f"{BASE_URL}/api/auth/register"
+LOGIN_URL = f"{BASE_URL}/api/auth/login"
+LOGOUT_URL = f"{BASE_URL}/api/auth/logout"
+TOKEN_URL = f"{BASE_URL}/api/auth/token"
+USER_INFO_URL = f"{BASE_URL}/api/auth/user"
+ALL_ORDERS_LIST_URL = f"{BASE_URL}/api/orders/all"
+
